@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Classmate Introductions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 1.5rem;
+            max-width: 700px;
+        }
+        h1, h2 {
+            color: #1b3b72;
+        }
+        label {
+            display: block;
+            margin: 0.5rem 0 0.2rem;
+            font-weight: 600;
+        }
+        input {
+            width: 100%;
+            padding: 0.45rem;
+            margin-bottom: 0.8rem;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+        }
+        button {
+            padding: 0.75rem 1.2rem;
+            background: #1b3b72;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #163260;
+        }
+        .message {
+            margin: 0.5rem 0 1rem;
+            color: #155724;
+            background: #d4edda;
+            padding: 0.85rem;
+            border-radius: 6px;
+        }
+        .warning {
+            color: #856404;
+            background: #fff3cd;
+        }
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 0.75rem;
+            background: #f9f9ff;
+        }
+    </style>
+</head>
+<body>
+    <h1>Classmate Introductions</h1>
+
+    <div id="intro-output"></div>
+
+    <form id="classmate-form">
+        <h2>Add a new classmate</h2>
+        <label for="name-input">Name</label>
+        <input id="name-input" type="text" placeholder="Enter name" />
+
+        <label for="section-input">Section</label>
+        <input id="section-input" type="text" placeholder="Enter section" />
+
+        <label for="subject-input">Favorite subject</label>
+        <input id="subject-input" type="text" placeholder="Enter favorite subject" />
+
+        <button type="submit">Add Classmate</button>
+    </form>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
